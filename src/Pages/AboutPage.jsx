@@ -25,9 +25,9 @@ const DirectorAvatar = ({ photo, alt, fallback }) => {
 };
 
 const kambleStats = [
-  { label: 'India TV सोबत अनुभव', value: '18+ वर्षे' },
-  { label: 'YouTube सबस्क्रायबर्स', value: '425K+' },
-  { label: 'एकूण व्ह्यूज', value: '650M+' },
+  { label: 'India TV Experience', value: '18+ Years' },
+  { label: 'YouTube Subscribers', value: '425K+' },
+  { label: 'Total Views', value: '650M+' },
 ];
 
 const AboutPage = () => {
@@ -43,10 +43,10 @@ const AboutPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-brand-black text-brand-white w-full pb-16" lang="mr">
+    <div className="min-h-screen bg-brand-black text-brand-white w-full pb-16" lang="en">
       <SEO
-        title="आमच्याविषयी | संचालक - श्री. अजय कांबळे"
-        description="टॉप न्यूज मराठीचे संचालक व मुख्य संपादक श्री. अजय कांबळे यांची संपूर्ण माहिती — India TV मधील १८ वर्षांचा अनुभव, Deccan AV Media LLP आणि टॉप न्यूज मराठीची वाटचाल."
+        title="About Us | Director - Mr. Ajay Kamble"
+        description="Learn about Mr. Ajay Kamble, Director of Deccan AV Media LLP & Editor-in-Chief of Top News Marathi — 18+ years of leadership at India TV, Deccan AV Media LLP, and the journey of Top News Marathi."
         schema={schema}
       />
 
@@ -55,23 +55,23 @@ const AboutPage = () => {
         {/* Breadcrumb */}
         <nav className="flex items-center flex-wrap gap-2 text-[10px] md:text-xs text-brand-gray-light mb-8 uppercase tracking-widest font-bold">
           <Link to="/" className="hover:text-brand-red transition-colors flex items-center gap-1">
-            <Home size={12} /> होम
+            <Home size={12} /> Home
           </Link>
           <ChevronRight size={12} className="text-brand-red" />
-          <span className="text-brand-white">आमच्याविषयी</span>
+          <span className="text-brand-white">About Us</span>
         </nav>
 
         {/* Director Hero Card — Ajay Kamble */}
         <div className="flex flex-col md:flex-row items-center md:items-start text-center md:text-left gap-8 md:gap-10 bg-brand-gray-dark border border-brand-gray/20 rounded-2xl p-6 md:p-8 lg:p-10 mb-10">
-          <DirectorAvatar photo="/ajay_kamble.jpeg" alt="श्री. अजय कांबळे" fallback="AK" />
+          <DirectorAvatar photo="/ajay_kamble.jpeg" alt="Mr. Ajay Kamble" fallback="AK" />
 
           <div className="flex-1 w-full flex flex-col justify-center h-full pt-2 md:pt-4">
             <div>
               <span className="inline-block text-[10px] bg-brand-red/10 text-brand-red border border-brand-red/30 px-3 py-0.5 rounded-full font-black uppercase tracking-widest mb-3">
-                संचालक प्रोफाइल
+                Director Profile
               </span>
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-black text-brand-white mt-1 mb-2 tracking-tight">
-                श्री. अजय कांबळे
+                Mr. Ajay Kamble
               </h1>
               <p className="text-brand-red font-bold text-sm md:text-base lg:text-lg mb-6">
                 Director, Deccan AV Media LLP · Editor-in-Chief, Top News Marathi
@@ -197,9 +197,8 @@ const AboutPage = () => {
           className="flex items-center justify-between gap-4 bg-brand-gray-dark border border-brand-gray/20 rounded-2xl p-6 md:p-8 mt-4 hover:border-brand-red/40 transition-colors group"
         >
           <div>
-            <span className="text-[10px] text-brand-gray-light uppercase tracking-widest font-bold">आमचे इतर संचालक</span>
-            <h2 className="text-xl md:text-2xl font-black text-brand-white mt-1">Dr. Anirban Sarkar</h2>
-            <p className="text-brand-red text-sm font-bold mt-0.5">Chairman &amp; Managing Director, Deccan Group</p>
+            <h2 className="text-xl md:text-2xl font-black text-brand-white">Dr. Anirban Sarkar</h2>
+            <p className="text-brand-red text-sm font-bold mt-0.5">Chairman &amp; Managing Director, Deccan Group · Director, Deccan AV Media LLP</p>
           </div>
           <ChevronRight size={24} className="text-brand-red flex-shrink-0 group-hover:translate-x-1 transition-transform" />
         </Link>

@@ -25,9 +25,9 @@ const DirectorAvatar = ({ photo, alt, fallback }) => {
 };
 
 const sarkarStats = [
-  { label: 'उद्योग अनुभव', value: '25+ वर्षे' },
-  { label: 'DWTPL स्थापना वर्ष', value: '1998' },
-  { label: 'भाषा प्राविण्य', value: '8' },
+  { label: 'Industry Experience', value: '25+ Years' },
+  { label: 'DWTPL Founded', value: '1998' },
+  { label: 'Languages Spoken', value: '8' },
 ];
 
 const AnirbanSarkarPage = () => {
@@ -43,10 +43,10 @@ const AnirbanSarkarPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-brand-black text-brand-white w-full pb-16" lang="mr">
+    <div className="min-h-screen bg-brand-black text-brand-white w-full pb-16" lang="en">
       <SEO
-        title="डॉ. अनिरबन सरकार | संचालक प्रोफाइल"
-        description="Deccan Group चे चेअरमन व व्यवस्थापकीय संचालक, 'Waterman of India' म्हणून ओळखले जाणारे डॉ. अनिरबन सरकार यांची संपूर्ण माहिती — जल तंत्रज्ञान, सामाजिक कार्य आणि माध्यम क्षेत्रातील योगदान."
+        title="Dr. Anirban Sarkar | Director Profile"
+        description="Comprehensive profile of Dr. Anirban Sarkar, Chairman & Managing Director of Deccan Group and Director of Deccan AV Media LLP — Recognized as the 'Waterman of India', pioneer in water treatment, environmental tech, philanthropy, and media."
         schema={schema}
       />
 
@@ -55,14 +55,14 @@ const AnirbanSarkarPage = () => {
         {/* Breadcrumb */}
         <nav className="flex items-center flex-wrap gap-2 text-[10px] md:text-xs text-brand-gray-light mb-8 uppercase tracking-widest font-bold">
           <Link to="/" className="hover:text-brand-red transition-colors flex items-center gap-1">
-            <Home size={12} /> होम
+            <Home size={12} /> Home
           </Link>
           <ChevronRight size={12} className="text-brand-red" />
           <Link to="/about" className="hover:text-brand-red transition-colors">
-            आमच्याविषयी
+            About Us
           </Link>
           <ChevronRight size={12} className="text-brand-red" />
-          <span className="text-brand-white">डॉ. अनिरबन सरकार</span>
+          <span className="text-brand-white">Dr. Anirban Sarkar</span>
         </nav>
 
         {/* Director Hero Card */}
@@ -72,7 +72,7 @@ const AnirbanSarkarPage = () => {
           <div className="flex-1 w-full flex flex-col justify-center h-full pt-2 md:pt-4">
             <div>
               <span className="inline-block text-[10px] bg-brand-red/10 text-brand-red border border-brand-red/30 px-3 py-0.5 rounded-full font-black uppercase tracking-widest mb-3">
-                संचालक प्रोफाइल
+                Director Profile
               </span>
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-black text-brand-white mt-1 mb-2 tracking-tight">
                 Dr. Anirban Sarkar
@@ -187,6 +187,18 @@ const AnirbanSarkarPage = () => {
             community empowerment.
           </p>
         </div>
+
+        {/* Cross-link to other director's profile */}
+        <Link
+          to="/about"
+          className="flex items-center justify-between gap-4 bg-brand-gray-dark border border-brand-gray/20 rounded-2xl p-6 md:p-8 mt-4 hover:border-brand-red/40 transition-colors group"
+        >
+          <div>
+            <h2 className="text-xl md:text-2xl font-black text-brand-white">Mr. Ajay Kamble</h2>
+            <p className="text-brand-red text-sm font-bold mt-0.5">Director, Deccan AV Media LLP · Editor-in-Chief, Top News Marathi</p>
+          </div>
+          <ChevronRight size={24} className="text-brand-red flex-shrink-0 group-hover:translate-x-1 transition-transform" />
+        </Link>
       </div>
     </div>
   );
