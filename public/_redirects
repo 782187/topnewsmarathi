@@ -1,3 +1,9 @@
+# Proxy RSS & Atom feeds to the backend API server
+/rss.xml    https://api.topnewsmarathi.com/rss.xml    200
+/atom.xml   https://api.topnewsmarathi.com/atom.xml   200
+/rss/*      https://api.topnewsmarathi.com/rss/:splat 200
+/atom/*     https://api.topnewsmarathi.com/atom/:splat 200
+
 # Netlify redirects for SPA routing
 # Handle all routes by serving index.html
 /*    /index.html   200
