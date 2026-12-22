@@ -26,7 +26,7 @@ const DirectorAvatar = ({ photo, alt, fallback }) => {
 
 const kambleStats = [
   { label: 'India TV Experience', value: '18+ Years' },
-  { label: 'YouTube Subscribers', value: '425K+' },
+  { label: 'YouTube Subscribers', value: '456K+' },
   { label: 'Total Views', value: '650M+' },
 ];
 
